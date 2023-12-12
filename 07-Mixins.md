@@ -8,24 +8,49 @@ If you want to customize the default settings, take a look at the `Settings.Jonn
 
 These are the available mixins:
 
-| Mixin name (Prefix: `Jonnitto.PrettyEmbed`) | Description                                                                 | Default value | Enabled per default | Video | Audio | YouTube/Vimeo | VideoStreaming |
-| ------------------------------------------- | --------------------------------------------------------------------------- | :-----------: | :-----------------: | :---: | :---: | :-----------: | :------------: |
-| `Helper:Mixin.Autoplay`                     | Enables autoplay                                                            |    `false`    |                     |   ✓   |       |               |       ✓        |
-| `Helper:Mixin.BackendLabel`                 | Read the title of the video and set this as label in the content tree       |               |          ✓          |       |       |       ✓       |                |
-| `Helper:Mixin.Controls`                     | Show the controls                                                           |    `true`     |                     |   ✓   |       |       ✓       |       ✓        |
-| `Helper:Mixin.Groups`                       | Enables the inspector groups                                                |               |          ✓          |   ✓   |   ✓   |       ✓       |       ✓        |
-| `Helper:Mixin.Image`                        | Add the preview image property                                              |               |          ✓          |   ✓   |       |       ✓       |       ✓        |
-| `Helper:Mixin.Lightbox`                     | Open the video in a lightbox property                                       |    `false`    |          ✓          |   ✓   |       |       ✓       |       ✓        |
-| `Helper:Mixin.Loop`                         | Loop the video                                                              |    `false`    |                     |   ✓   |   ✓   |       ✓       |                |
-| `Helper:Mixin.Metadata`                     | Safe the metadata, e.g. duration and all the data from the oembed service.  |               |          ✓          |   ✓   |   ✓   |       ✓       |                |
-| `Helper:Mixin.Muted`                        | Mutes the player                                                            |    `false`    |                     |   ✓   |       |       ✓       |       ✓        |
-| `Helper:Mixin.PreserveAspectRatio`          | If the lightbox is active, the preview image can preserve his aspect ratio. |    `true`     |          ✓          |       |       |       ✓       |                |
-| `Helper:Mixin.Title`                        | Pass the title as `aria-label` to the component.                            |    `true`     |          ✓          |       |       |               |                |
-| `Audio:Mixin.Assets`                        | Set assets (internal) for the audio player                                  |               |          ✓          |       |   ✓   |               |                |
-| `Audio:Mixin.ExternalSources`               | Set external sources for the audio player                                   |               |          ✓          |       |   ✓   |               |                |
-| `Audio:Mixin.Sources`                       | Combine internal and external sources for the audio player                  |               |          ✓          |       |   ✓   |               |                |
-| `Video:Mixin.Assets`                        | Set assets (internal) for the video player                                  |               |          ✓          |   ✓   |       |               |                |
-| `Video:Mixin.ExternalSources`               | Set external sources for the video player                                   |               |          ✓          |   ✓   |       |               |                |
-| `Video:Mixin.Sources`                       | Combine internal and external sources for the video player                  |               |          ✓          |   ✓   |       |               |                |
-| `Video:Mixin.Tracks`                        | Enable setting of subtitles and captions                                    |               |          ✓          |   ✓   |       |               |                |
-| `VideoPlatforms:Mixin.VideoID`              | Let the user enter the video ID or the URL                                  |               |          ✓          |       |       |       ✓       |                |
+## PrettyEmbedHelper mixins
+
+The mixins are prefixed with `Jonnitto.PrettyEmbedHelper:Mixin`
+
+| Mixin name            | Description                                                                 | Default | Enabled | Video | Audio | YouTube / Vimeo | Streaming |
+| --------------------- | --------------------------------------------------------------------------- | :-----: | :-----: | :---: | :---: | :-------------: | :-------: |
+| `Autoplay`            | Enables autoplay                                                            | `false` |         |   ✓   |       |                 |     ✓     |
+| `BackendLabel`        | Read the title of the video and set this as label in the content tree       |         |    ✓    |       |       |        ✓        |           |
+| `Controls`            | Show the controls                                                           | `true`  |         |   ✓   |       |        ✓        |     ✓     |
+| `Groups`              | Enables the inspector groups                                                |         |    ✓    |   ✓   |   ✓   |        ✓        |     ✓     |
+| `Image`               | Add the preview image property                                              |         |    ✓    |   ✓   |       |        ✓        |     ✓     |
+| `Lightbox`            | Open the video in a lightbox property                                       | `false` |    ✓    |   ✓   |       |        ✓        |     ✓     |
+| `Loop`                | Loop the video                                                              | `false` |         |   ✓   |   ✓   |        ✓        |           |
+| `Metadata`            | Safe the metadata, e.g. duration and all the data from the oembed service.  |         |    ✓    |   ✓   |   ✓   |        ✓        |           |
+| `Muted`               | Mutes the player                                                            | `false` |         |   ✓   |       |        ✓        |     ✓     |
+| `PreserveAspectRatio` | If the lightbox is active, the preview image can preserve his aspect ratio. | `true`  |    ✓    |       |       |        ✓        |           |
+| `Title`               | Pass the title as `aria-label` to the component.                            | `true`  |    ✓    |       |       |                 |           |
+
+## PrettyEmbedAudio mixins
+
+The mixins are prefixed with `Jonnitto.PrettyEmbedAudio:Mixin`
+
+| Mixin name        | Description                                                | Default | Enabled |
+| ----------------- | ---------------------------------------------------------- | :-----: | :-----: |
+| `Assets`          | Set assets (internal) for the audio player                 |         |    ✓    |
+| `ExternalSources` | Set external sources for the audio player                  |         |    ✓    |
+| `Sources`         | Combine internal and external sources for the audio player |         |    ✓    |
+
+## PrettyEmbedVideo mixins
+
+The mixins are prefixed with `Jonnitto.PrettyEmbedVideo:Mixin`
+
+| Mixin name        | Description                                                | Default | Enabled |
+| ----------------- | ---------------------------------------------------------- | :-----: | :-----: |
+| `Assets`          | Set assets (internal) for the video player                 |         |    ✓    |
+| `ExternalSources` | Set external sources for the video player                  |         |    ✓    |
+| `Sources`         | Combine internal and external sources for the video player |         |    ✓    |
+| `Tracks`          | Enable setting of subtitles and captions                   |         |    ✓    |
+
+## PrettyEmbedVideoPlatforms mixin
+
+The mixin is prefixed with `Jonnitto.PrettyEmbedVideoPlatforms:Mixin`
+
+| Mixin name | Description                                | Default | Enabled |
+| ---------- | ------------------------------------------ | :-----: | :-----: |
+| `VideoID`  | Let the user enter the video ID or the URL |         |    ✓    |
