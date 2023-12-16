@@ -1,3 +1,15 @@
+# Overwrite styles with custom properties
+
+The generated CSS has a lot of custom properties with default values. The key to the property is the same as in the `_Variables.scss` file, the `$` ist just replaced width `--`. So, for example if you want to change the size of the play button, you could do it like that in your css:
+
+```css
+:root {
+    --prettyembed-button-play-size: 60px;
+}
+```
+
+> If you want, you can also target single player with this with a `style` attribute.
+
 # Disable inclusion of the CSS file
 
 If you want to load your own CSS, you can disable it like that:
@@ -15,12 +27,8 @@ If you use SCCS in your build pipeline, you can adjust the look and feel of [`Ma
 ```scss
 // Buttons (play / pause)
 $prettyembed-button-play-size: 72px !default;
-$prettyembed-button-pause-size: calc(
-  $prettyembed-button-play-size / 2
-) !default;
-$prettyembed-button-pause-margin: calc(
-  $prettyembed-button-pause-size / 2
-) !default;
+$prettyembed-button-pause-size: calc($prettyembed-button-play-size / 2) !default;
+$prettyembed-button-pause-margin: calc($prettyembed-button-pause-size / 2) !default;
 $prettyembed-button-opacity: 0.9 !default;
 $prettyembed-button-scale: 0.8 !default;
 $prettyembed-button-scale-hover: 1 !default;
@@ -28,11 +36,11 @@ $prettyembed-button-scale-active: 0.9 !default;
 $prettyembed-button-foreground-color: #fff !default;
 $prettyembed-button-background-color: #000 !default;
 $prettyembed-button-background-opactiy: 0.4 !default;
+$prettyembed-button-background-stroke: 5 !default;
 
 // Lightbox
 $prettyembed-lightbox-include: true !default;
-$prettyembed-lightbox-overlay-color: #0b0b0b !default;
-$prettyembed-lightbox-overlay-opacity: 0.8 !default;
+$prettyembed-lightbox-overlay-background: rgba(11, 11, 11, 0.8) !default;
 $prettyembed-lightbox-padding: 15px !default;
 $prettyembed-lightbox-max-width: 900px !default;
 $prettyembed-lightbox-shadow: 0 0 8px rgba(#000, 0.6) !default;
